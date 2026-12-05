@@ -3,25 +3,31 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Kamil Szwaradzki — Backend PHP Developer</title>
-<meta name="description" content="Backend PHP developer (Laravel, Symfony) with almost 6 years of commercial experience. Open-source projects and production case studies.">
+<title>Kamil Szwaradzki, PHP developer</title>
+<meta name="description" content="PHP developer (Laravel, Symfony) from Olsztyn, working commercially since 2020. Available for B2B projects.">
+<link rel="alternate" hreflang="en" href="https://kamilszwaradzki.github.io/">
+<link rel="alternate" hreflang="pl" href="https://kamilszwaradzki.github.io/pl/">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
 <header class="hero">
-  <div class="wrap hero-inner">
-    <img class="avatar" src="images/kamil.jpeg" alt="Kamil Szwaradzki">
-    <div>
-      <h1>Kamil Szwaradzki</h1>
-      <p class="tagline">Backend PHP Developer (Laravel / Symfony)</p>
-      <p class="lede">Almost 6 years building and maintaining production systems: e-commerce, SaaS, and regulated (medical) platforms.</p>
-      <nav class="links">
-        <a href="https://github.com/kamilszwaradzki" target="_blank" rel="noopener">GitHub</a>
-        <a href="https://code4all.eu" target="_blank" rel="noopener">code4all.eu</a>
-        <a href="https://www.linkedin.com/in/kamil-szwaradzki" target="_blank" rel="noopener">LinkedIn</a>
-        <a href="mailto:kamil.szwaradzki@gmail.com">Email</a>
-      </nav>
+  <div class="wrap">
+    <nav class="lang" aria-label="Language"><span aria-current="true">EN</span> · <a href="pl/" hreflang="pl" lang="pl">PL</a></nav>
+    <div class="hero-inner">
+      <img class="avatar" src="images/kamil.jpeg" alt="Kamil Szwaradzki">
+      <div>
+        <h1>Kamil Szwaradzki</h1>
+        <p class="tagline">PHP developer · Laravel, Symfony</p>
+        <p class="lede">I've been doing this commercially since 2020, at software houses, product companies and on my own B2B contracts. Based in Olsztyn, Poland.</p>
+        <p class="avail"><strong>Available for B2B projects.</strong><br>
+          <span class="contact-row"><a href="tel:+48727935718">+48 727 935 718</a>, <a href="mailto:kamil.szwaradzki@gmail.com">kamil.szwaradzki@gmail.com</a></span></p>
+        <nav class="links">
+          <a href="https://github.com/kamilszwaradzki" target="_blank" rel="noopener">GitHub</a>
+          <a href="https://www.linkedin.com/in/kamil-szwaradzki" target="_blank" rel="noopener">LinkedIn</a>
+          <a href="https://code4all.eu" target="_blank" rel="noopener">code4all.eu</a>
+        </nav>
+      </div>
     </div>
   </div>
 </header>
@@ -29,67 +35,119 @@
 <main class="wrap">
 
   <section class="block">
-    <h2>Open-source projects</h2>
-    <p class="block-note">Most of my commercial PHP work sits behind client NDAs — these are public repos written specifically to be readable.</p>
+    <h2>Production work</h2>
+    <p class="block-note">Most of it is under NDA, so there are no links.</p>
     <div class="list">
 
       <article class="entry">
-        <h3>php-backend-demo</h3>
-        <p class="meta">Laravel 10 · REST API</p>
-        <p>A RESTful task-management API written as an open-source showcase of clean code and layered architecture.</p>
-        <a class="repo-link" href="https://github.com/kamilszwaradzki/php-backend-demo" target="_blank" rel="noopener">View on GitHub</a>
+        <h3>Document system for a security company</h3>
+        <p class="meta">Encrypted Software · B2B contract · Feb-Jul 2026, Sep 2026</p>
+        <p>Documents written in the browser and archived, guarded sites, clients, and a map of site locations. I designed and built it, and upgraded it from Laravel 10 to 12 along the way. Builds and tests ran in Jenkins.</p>
+        <p class="tech">PHP 8, Laravel, Sanctum, MySQL, Blade, Leaflet.js, TinyMCE, Jenkins, PHPUnit</p>
       </article>
 
       <article class="entry">
-        <h3>project-manager</h3>
-        <p class="meta">Laravel</p>
-        <p>A side project-management tool — another example of code outside NDA-covered client work.</p>
-        <a class="repo-link" href="https://github.com/kamilszwaradzki/project-manager" target="_blank" rel="noopener">View on GitHub</a>
+        <h3>Fibre-optic measurement data viewer</h3>
+        <p class="meta">FOLAB GmbH · employment · Oct-Nov 2026</p>
+        <p>Electron desktop app that plots measurement data from fibre-optic sensors. I took over a codebase with a lot of bugs, fixed many of them, made the app faster, added a heatmap view and redesigned the UI, login screen included.</p>
+        <p class="tech">TypeScript, Vue 3, Quasar 2, Electron 44/45, Chart.js 4, Vitest, Playwright</p>
+      </article>
+
+      <article class="entry">
+        <h3>Sellasist integration and smaller jobs</h3>
+        <p class="meta">code4all.eu · B2B contracts · Aug-Sep 2025, Jan-Feb 2026</p>
+        <p>Connected an online store to Sellasist, a fulfilment service, in Symfony. Plus a few smaller Laravel jobs and one in WordPress.</p>
+        <p class="tech">PHP 8, Symfony, Laravel, WordPress, REST</p>
+      </article>
+
+      <article class="entry">
+        <h3>Gift-card shop</h3>
+        <p class="meta">ZEN Technology B.V. · contract · Apr 2024 - Jun 2025</p>
+        <p>Built on Symfony and OpenCart. I worked on both the old store (Symfony 5) and the new one (Symfony 6). Traffic tripled that year and the backend kept up without a rewrite. I also wrote the fuzzy product search, behind an adapter so it can be moved to Elasticsearch later.</p>
+        <p class="tech">PHP 8, Symfony 5/6, OpenCart, MySQL, RabbitMQ, Redis, Docker, Backbone.js, Riot.js, Chart.js, GitLab CI</p>
+      </article>
+
+      <article class="entry">
+        <h3>Clinic management system</h3>
+        <p class="meta">Codehome sp. z o.o. · contract · May-Jul 2024</p>
+        <p>Three months on a clinic management system: patients, appointments, payments, role-based access. Patient data had to be handled in line with GDPR.</p>
+        <p class="tech">Laravel 9-10, Sanctum, MySQL, Vue.js, Docker</p>
+      </article>
+
+      <article class="entry">
+        <h3>Invoicing app and PrestaShop module</h3>
+        <p class="meta">Webniko sp. z o.o. · contract · Jun-Aug 2023</p>
+        <p>An invoicing app (Symfony, API Platform, React) and a PrestaShop module that hides parts of a store from chosen customer groups.</p>
+        <p>One day a client's Shopify store stopped taking payments. The integration was written in Python/Flask and its author had left without handing anything over. I'd never seen that code before, but I found the bug and payments were back the same day.</p>
+        <p class="tech">PHP 8.2, Symfony 6.3, API Platform 3, React 18, TypeScript 5, PostgreSQL, PrestaShop 8, Python/Flask</p>
+      </article>
+
+      <article class="entry">
+        <h3>CRM sold as SaaS</h3>
+        <p class="meta">Nextkrok sp. z o.o. · employment · Apr 2022 - Jun 2023</p>
+        <p>A CRM based on vtenext (built on vtiger) that the company sold as SaaS. I wrote new modules, including one for ESA and some warehouse features, and installed, updated and backed it up on clients' servers.</p>
+        <p class="tech">PHP 7, vtenext, MySQL, jQuery, Smarty, SVN</p>
+      </article>
+
+      <article class="entry">
+        <h3>Earlier work</h3>
+        <p class="meta">Cairo-Soft, Anurit, Freshview · Sep 2020 - Dec 2021</p>
+        <p>Started at Cairo-Soft (Symfony, car-parts shops), then Anurit (CodeIgniter apps for a UK insurer) and Freshview (an internal Laravel and Livewire tool for a marketing team).</p>
       </article>
 
     </div>
   </section>
 
   <section class="block">
-    <h2>Selected production work</h2>
-    <p class="block-note">Client work under NDA — described here, not linked.</p>
+    <h2>Side projects</h2>
+    <p class="block-note">Written in my own time, all on GitHub.</p>
     <div class="list">
 
       <article class="entry">
-        <h3>Gift-card e-commerce platform</h3>
-        <p class="meta">ZEN Technology B.V. · Symfony 6, OpenCart, RabbitMQ, Redis</p>
-        <p>Scaled the backend through a 200% traffic increase within a year without an architecture redesign. Fuzzy search engine built with the adapter pattern, prepared for a future Elasticsearch integration.</p>
+        <h3><a href="https://github.com/kamilszwaradzki/revenue-and-expense-ledger-ksir" target="_blank" rel="noopener">revenue-and-expense-ledger-ksir</a></h3>
+        <p>The Polish tax ledger for sole traders (KPiR) as a web app instead of a spreadsheet. Symfony API, React with Material UI on top.</p>
+        <p class="tech">Symfony 6.4, React 18, PostgreSQL</p>
       </article>
 
       <article class="entry">
-        <h3>Healthcare management system</h3>
-        <p class="meta">Codehome sp. z o.o. · Laravel 9, Vue.js, MySQL</p>
-        <p>Multi-module medical system — patients, appointments, payments. RBAC authorization and a GDPR-compliant architecture for sensitive patient data.</p>
+        <h3><a href="https://github.com/kamilszwaradzki/subscription-service" target="_blank" rel="noopener">subscription-service</a></h3>
+        <p>Subscription billing backend: a state machine for the subscription lifecycle, signed payment webhooks and a grace period before access is cut off. The design decisions are written down as ADRs in the repo.</p>
+        <p class="tech">Symfony, Messenger, PHP 8.3</p>
       </article>
 
       <article class="entry">
-        <h3>Invoice generator &amp; PrestaShop module</h3>
-        <p class="meta">Webniko sp. z o.o. · Symfony, API Platform, PrestaShop</p>
-        <p>Invoice management system plus a custom PrestaShop permission module. Fixed a critical Shopify checkout issue affecting live sales conversion.</p>
+        <h3><a href="https://github.com/kamilszwaradzki/woocommerce-integration-with-api-demo" target="_blank" rel="noopener">woocommerce-integration-with-api-demo</a></h3>
+        <p>WordPress plugin that pulls products from an external API into WooCommerce and sends orders back.</p>
+        <p class="tech">WordPress, WooCommerce, PHP</p>
+      </article>
+
+      <article class="entry">
+        <h3><a href="https://github.com/kamilszwaradzki/demo-presta-modules" target="_blank" rel="noopener">demo-presta-modules</a></h3>
+        <p>Four PrestaShop modules: product bundles, abandoned-cart emails, stock across several warehouses, loyalty points.</p>
+        <p class="tech">PrestaShop, PHP, Smarty</p>
       </article>
 
     </div>
   </section>
 
   <section class="block">
-    <h2>Stack</h2>
+    <h2>What I've used at work</h2>
     <div class="stack-grid">
       <div>
-        <h4>Backend</h4>
-        <p>PHP 7/8, Symfony, Laravel, Doctrine ORM, REST API, PHPUnit</p>
+        <h4>PHP</h4>
+        <p>5.6 to 8.2. Symfony 4-6, Laravel 6 and 9-12, API Platform, Doctrine, CodeIgniter</p>
       </div>
       <div>
-        <h4>Data &amp; infra</h4>
-        <p>MySQL, PostgreSQL, MongoDB, Redis, RabbitMQ, Docker, CI/CD</p>
+        <h4>Shops</h4>
+        <p>PrestaShop, OpenCart, WooCommerce, Shopify (one integration fix)</p>
+      </div>
+      <div>
+        <h4>Data, infra</h4>
+        <p>MySQL, PostgreSQL, Redis, RabbitMQ, Docker, GitLab CI, Jenkins</p>
       </div>
       <div>
         <h4>Frontend</h4>
-        <p>React, Vue.js, TypeScript</p>
+        <p>Vue 3, React 18, TypeScript, Livewire, Alpine.js, Tailwind, Chart.js</p>
       </div>
     </div>
   </section>
@@ -97,8 +155,7 @@
 </main>
 
 <footer class="wrap">
-  <p>For the full story — background, philosophy, client references — see <a href="https://code4all.eu" target="_blank" rel="noopener">code4all.eu</a>.</p>
-  <p class="muted">© 2026 Kamil Szwaradzki · Barczewo, Poland</p>
+  <p>Kamil Szwaradzki, Olsztyn. More about me on <a href="https://code4all.eu" target="_blank" rel="noopener">code4all.eu</a>.</p>
 </footer>
 
 </body>

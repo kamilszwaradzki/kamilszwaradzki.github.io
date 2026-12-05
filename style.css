@@ -57,7 +57,15 @@ h1, h2, h3 {
 
 /* Header */
 
-.hero { padding: 4.5rem 0 3rem; }
+.hero { padding: 2rem 0 3rem; }
+
+.lang {
+  text-align: right;
+  font-size: 0.85rem;
+  color: var(--ink-faint);
+  margin-bottom: 2.5rem;
+}
+.lang [aria-current] { color: var(--ink); font-weight: 600; }
 
 .hero-inner {
   display: flex;
@@ -90,6 +98,14 @@ h1 {
   color: var(--ink-soft);
   max-width: 52ch;
 }
+
+.avail {
+  margin: 0 0 1rem;
+  font-size: 0.95rem;
+  color: var(--ink-soft);
+}
+.avail strong { color: var(--ink); font-weight: 600; }
+.contact-row a { white-space: nowrap; }
 
 .links {
   display: flex;
@@ -125,18 +141,24 @@ main.wrap { padding-bottom: 2rem; }
   font-size: 1.12rem;
 }
 
+.entry h3 a { color: inherit; }
+
 .entry .meta {
   margin: 0.1rem 0 0.5rem;
   color: var(--ink-faint);
   font-size: 0.88rem;
 }
 
-.entry p:not(.meta) {
+.entry p:not(.meta):not(.tech) {
   margin: 0 0 0.4rem;
   color: var(--ink-soft);
 }
 
-.repo-link { font-size: 0.92rem; }
+.entry .tech {
+  margin: 0;
+  color: var(--ink-faint);
+  font-size: 0.85rem;
+}
 
 .stack-grid {
   display: grid;
@@ -175,10 +197,8 @@ footer.wrap > p:first-child {
   padding-top: 2rem;
 }
 
-.muted { color: var(--ink-faint); font-size: 0.85rem; }
-
 @media (max-width: 560px) {
-  .hero { padding-top: 3rem; }
+  .lang { margin-bottom: 1.5rem; }
   .hero-inner { flex-direction: column; gap: 1.2rem; }
   .stack-grid > div { grid-template-columns: 1fr; gap: 0.1rem; }
 }
